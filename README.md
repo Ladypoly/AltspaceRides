@@ -4,7 +4,7 @@ Ride catalog and bundles for the Campfire world. The world reads `journeys.json`
 (`https://raw.githubusercontent.com/Ladypoly/AltspaceRides/main/journeys.json`), so rides change without republishing the world.
 
 - **journeys.json**: `current` = the ride everyone gets on join; `journeys` = the list on the picker panel, in this order.
-  Each entry: `id`, `title`, `sub`, `when`, `asset` (the `.bee` address), optional `admin: true` (admins only).
+  Each entry: `id`, `title`, `sub`, `when`, `asset` (the `.bee` address), optional `admin: true` (admins only), `hidden: true` (not on the panel), `always: true` (loaded for everybody on join, never swapped out; The Well Fall easter egg).
   An entry without `asset` shows as "coming soon".
 - **Bundles**: one release per ride (tag = ride id), the `.bee` from Unity's `SnippetBundles` folder as its file.
   Files are too big for the repo itself (100 MB limit); release files can be up to 2 GB.
