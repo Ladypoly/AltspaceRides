@@ -3,11 +3,11 @@
   "journeys": [
     { "id": "krampus", "title": "He Is Coming For You", "sub": "A Krampus night sleigh ride", "when": "Journey 02 · Dec 2026",
       "description": "Krampusnacht, the 5th of December. Climb on the sleigh with your friends and ride out into the snowy night. Stay close to the lantern. Jump off any time to come back.",
-      "length": "4:40", "riders": "up to 16 riders", "size": "142 MB",
-      "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/krampus/krampusdarkride-snippet-bb573b36.bee?v=20261207b" },
+      "length": "4:40", "riders": "up to 16 riders", "size": "143 MB",
+      "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/krampus/krampusdarkride-snippet-bb573b36.bee?v=20261209a" },
     { "id": "wellfall", "title": "The Fall", "sub": "A narrated fall through space", "when": "Journey 01 · Dec 2026",
       "description": "Jump into the wishing well on the second island and keep falling, together with everyone who jumps with you. Walk sideways to leave early.",
-      "length": "2:37", "riders": "up to 25 riders", "size": "49 MB", "always": true, "hidden": true, "cave": "WellFallCave",
-      "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/wellfall/wellfall-snippet-0168ed55.bee?v=20261207b" }
+      "length": "2:37", "riders": "up to 25 riders", "size": "50 MB", "always": true, "hidden": true, "cave": "WellFallCave",
+      "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/wellfall/wellfall-snippet-0168ed55.bee?v=20261209a" }
   ]
 }
