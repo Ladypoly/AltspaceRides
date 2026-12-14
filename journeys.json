@@ -11,7 +11,7 @@
       "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/wellfall/wellfall-snippet-0168ed55.bee?v=20261209a" },
     { "id": "christmasexpress", "title": "The Christmas Express", "sub": "An Arctic railway adventure", "when": "Journey 03 · Admin preview", "admin": true,
       "description": "All aboard, humans and robots! Step onto the snowy platform, select your assigned seat and follow the northern lights across the ice. Keep an eye on the conductor. He knows a shortcut.",
-      "length": "5:14", "riders": "up to 4 riders", "size": "139 MB",
-      "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/christmasexpress/christmasexpress-snippet-c3b2d07b.bee?v=20261214-4c19a7a4d1" }
+      "length": "5:19", "riders": "up to 4 riders", "size": "142 MB",
+      "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/christmasexpress/christmasexpress-snippet-c3b2d07b.bee?v=20261214-1e20af5b71" }
   ]
 }
