@@ -1,5 +1,5 @@
 {
-  "current": "krampus",
+  "current": "christmasexpress",
   "journeys": [
     { "id": "krampus", "title": "He Is Coming For You", "sub": "A Krampus night sleigh ride", "when": "Journey 02 · Dec 2026",
       "description": "Krampusnacht, the 5th of December. Climb on the sleigh with your friends and ride out into the snowy night. Stay close to the lantern. Jump off any time to come back.",
@@ -9,9 +9,9 @@
       "description": "Jump into the wishing well on the second island and keep falling, together with everyone who jumps with you. Walk sideways to leave early.",
       "length": "2:37", "riders": "up to 25 riders", "size": "50 MB", "always": true, "hidden": true, "cave": "WellFallCave",
       "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/wellfall/wellfall-snippet-0168ed55.bee?v=20261209a" },
-    { "id": "christmasexpress", "title": "The Christmas Express", "sub": "An Arctic railway adventure", "when": "Journey 03 · Admin preview", "admin": true,
-      "description": "All aboard, humans and robots! Step onto the snowy platform, choose any free seat and follow the northern lights across the ice. Keep an eye on the conductor. He knows a shortcut.",
-      "length": "5:19", "riders": "up to 4 riders", "size": "161 MB",
-      "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/christmasexpress/christmasexpress-snippet-c3b2d07b.bee?v=20261214-06d1172778" }
+    { "id": "christmasexpress", "title": "The Christmas Express", "sub": "An Arctic railway adventure", "when": "Journey 03 · Dec 2026",
+      "description": "All aboard, humans and robots! Choose a free seat and join Pip on an Arctic railway adventure. Watch for a whale, a herd of flying reindeer and a shortcut through the stars.",
+      "length": "5:19", "riders": "up to 4 riders", "size": "163 MB",
+      "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/christmasexpress/christmasexpress-22ef2cbe6e-snippet-c3b2d07b.bee?v=20261214-22ef2cbe6e" }
   ]
 }
