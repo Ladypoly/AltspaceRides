@@ -13,9 +13,9 @@
       "description": "All aboard, humans and robots! Choose a free seat and join Pip on an Arctic railway adventure. Watch for a whale, a herd of flying reindeer and a shortcut through the stars.",
       "length": "5:19", "riders": "up to 4 riders", "size": "163 MB",
       "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/christmasexpress/christmasexpress-22ef2cbe6e-snippet-c3b2d07b.bee?v=20261214-22ef2cbe6e" },
-    { "id": "stardustgarden", "title": "Stardust Garden", "sub": "A solar meditation in the sand", "when": "Meditation · Dec 2026", "admin": true,
-      "description": "Walk through stardust, move the planets and draw in the sand. Pair two planets and watch the ripples travel across their orbits. Stay as long as you like. Cross the outer gold ring to return.",
-      "length": "Open-ended", "riders": "No extra player limit", "size": "39.2 MB",
-      "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/stardustgarden/journey-stardustgarden-2af2768b.bee?v=20261215-da782d9a0e" }
+    { "id": "stardustgarden", "title": "Stardust Garden", "sub": "A pool of stardust", "when": "Meditation · Dec 2026", "admin": true,
+      "description": "Wade among the planets. Skim the surface for ripples or sweep your hands quickly to splash stars. Draw in the sand and guide planets into new orbits. Stay as long as you like. Cross the outer gold ring to return.",
+      "length": "Open-ended", "riders": "No extra player limit", "size": "39.6 MB",
+      "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/stardustgarden/stardustgarden-91ccd60350.bee?v=20261215-91ccd60350" }
   ]
 }
