@@ -14,8 +14,8 @@
       "length": "5:19", "riders": "up to 4 riders", "size": "163 MB",
       "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/christmasexpress/christmasexpress-22ef2cbe6e-snippet-c3b2d07b.bee?v=20261214-22ef2cbe6e" },
     { "id": "stardustgarden", "title": "Stardust Garden", "sub": "A pool of stardust", "when": "Meditation · Dec 2026", "admin": true,
-      "description": "Wade among the planets. Skim the surface for ripples or sweep your hands quickly to splash stars. Nudge planets into new orbits or switch on Player gravity at the sign on the right to draw them toward you. Stay as long as you like. Cross the outer gold ring to return.",
-      "length": "Open-ended", "riders": "No extra player limit", "size": "39.8 MB",
-      "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/stardustgarden/stardustgarden-3357a02a24.bee?v=20261215-3357a02a24" }
+      "description": "Wade among the planets. Skim the surface for ripples or sweep your hands quickly to splash stars. Push planets or turn on Player gravity. Enable Planet seats and click any planet or the Sun to sit. Move or jump to stand. Stay as long as you like. Cross the outer gold ring to return.",
+      "length": "Open-ended", "riders": "No extra player limit", "size": "39.9 MB",
+      "asset": "https://github.com/Ladypoly/AltspaceRides/releases/download/stardustgarden/stardustgarden-75e1739e11.bee?v=20261215-75e1739e11" }
   ]
 }
